@@ -1,0 +1,14 @@
+# Circle Area
+
+def CircleArea(r):
+    return r * r * 3.14
+
+def main():
+    r = int(input("Enter radius: "))
+
+    ret = CircleArea(r)
+
+    print(ret)
+
+if __name__ == "__main__":
+    main()
